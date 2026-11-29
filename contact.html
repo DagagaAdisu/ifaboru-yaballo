@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <title>Contact · Yabello Ifa Boru Special Boarding School</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#faf7f0',
+              100: '#f8f5ee',
+              200: '#eceae4',
+              300: '#e5e2dc',
+              400: '#e29324',
+              500: '#de9122',
+              600: '#0d2240',
+              700: '#0f2442',
+              800: '#0b1c34',
+              900: '#0d2240',
+            },
+            ink: {
+              900: '#0d2240',
+              700: '#5c6672',
+              500: '#6e7782',
+              300: '#8b9299',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-ink-900 antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-50 bg-brand-600 border-b border-brand-700">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="images/logo.png" alt="Yabello Ifa Boru" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+        <span class="font-bold text-white text-base sm:text-lg">Yabello Ifa Boru</span>
+      </a>
+
+      <button id="navToggle" class="lg:hidden text-white text-2xl p-2" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="mainNav" class="hidden lg:flex">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-6 text-sm font-medium">
+          <li><a href="index.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">About</a></li>
+          <li><a href="academics.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Academics</a></li>
+          <li><a href="admissions.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Admissions</a></li>
+          <li><a href="activities.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Activities</a></li>
+          <li><a href="achievements.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Achievements</a></li>
+          <li><a href="contact.html" class="block py-2 px-3 lg:px-0 text-white border-b-2 border-orange-400">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl">
+        <p class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-brand-600 mb-4">
+          <i class="fa-solid fa-envelope"></i> Get in Touch
+        </p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-ink-900 mb-6">
+          How Can We Assist You?
+        </h1>
+        <p class="text-lg text-ink-500">
+          Contact our team for inquiries regarding admissions, institutional partnerships, or general
+          information.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT INFO + FORM ===================== -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+
+        <!-- LEFT: Contact info -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Contact Information</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-8">Reach Our Team</h2>
+
+          <div class="space-y-4">
+
+            <div class="flex items-start gap-4 bg-brand-50 border border-brand-100 rounded-xl p-5">
+              <div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-location-dot text-brand-600 text-xl"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-1">Address</p>
+                <p class="text-ink-700">Yabello City, Oromia Region, Ethiopia</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 bg-brand-50 border border-brand-100 rounded-xl p-5">
+              <div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-phone text-brand-600 text-xl"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-1">Office</p>
+                <p class="text-ink-700">+251 22 921 84</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 bg-brand-50 border border-brand-100 rounded-xl p-5">
+              <div class="w-12 h-12 rounded-xl bg-white flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-envelope text-brand-600 text-xl"></i>
+              </div>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-1">Email</p>
+                <p class="text-ink-700 break-words">info@ifaboru-yabello.org</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Send a Message</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-8">We'd Love to Hear From You</h2>
+
+          <form id="contactForm" class="space-y-5" novalidate>
+            <div>
+              <label for="fullName" class="block text-sm font-semibold text-ink-700 mb-2">Full name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Your name" required
+                     class="w-full px-4 py-3 rounded-xl border border-brand-200 bg-white text-ink-900 placeholder:text-ink-300 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition">
+            </div>
+
+            <div>
+              <label for="email" class="block text-sm font-semibold text-ink-700 mb-2">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required
+                     class="w-full px-4 py-3 rounded-xl border border-brand-200 bg-white text-ink-900 placeholder:text-ink-300 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition">
+            </div>
+
+            <div>
+              <label for="subject" class="block text-sm font-semibold text-ink-700 mb-2">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What is this about?" required
+                     class="w-full px-4 py-3 rounded-xl border border-brand-200 bg-white text-ink-900 placeholder:text-ink-300 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition">
+            </div>
+
+            <div>
+              <label for="message" class="block text-sm font-semibold text-ink-700 mb-2">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help" required
+                        class="w-full px-4 py-3 rounded-xl border border-brand-200 bg-white text-ink-900 placeholder:text-ink-300 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition resize-y"></textarea>
+            </div>
+
+            <button type="submit"
+                    class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-7 py-3 rounded-full transition shadow-sm">
+              Send message <i class="fa-solid fa-paper-plane text-sm"></i>
+            </button>
+          </form>
+
+          <!-- Success message (hidden initially) -->
+          <div id="formSuccess" class="hidden mt-8 bg-brand-50 border border-brand-100 rounded-xl p-6">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-full bg-brand-600 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-check text-white text-lg"></i>
+              </div>
+              <div>
+                <p class="text-lg font-bold text-ink-900" id="successGreeting">Thank you.</p>
+                <p class="text-ink-500 text-sm mt-1">
+                  Your message has been sent. Our team will reach out to the email address you
+                  provided as soon as we can.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <div class="woven-divider" aria-hidden="true"></div>
+  <footer class="bg-brand-900 border-t border-brand-700 py-14">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="images/logo.png" alt="Yabello Ifa Boru Logo" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+          <h3 class="font-bold text-ink-900">Yabello Ifa Boru Boarding School</h3>
+        </div>
+        <p class="text-sm text-ink-500">
+          Empowering high-achieving youth through advanced academics, leadership development, and
+          country's innovation.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm text-ink-500">
+          <li><a href="about.html" class="hover:text-brand-700 transition">About the School</a></li>
+          <li><a href="academics.html" class="hover:text-brand-700 transition">Academics &amp; Curriculum</a></li>
+          <li><a href="admissions.html" class="hover:text-brand-700 transition">Admissions</a></li>
+          <li><a href="activities.html" class="hover:text-brand-700 transition">Clubs &amp; Activities</a></li>
+          <li><a href="achievements.html" class="hover:text-brand-700 transition">Achievements</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-ink-500">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-brand-600 mt-1"></i> Yabello City, West Arsi, Oromia Region, Ethiopia</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-brand-600 mt-1"></i> +251 22 921 84</li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-brand-600 mt-1"></i> info@ifaboru-yabello.org</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-brand-100 text-center text-sm text-ink-400">
+      &copy; 2026 Yabello Ifa Boru Special Boarding School. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <title>Activities · Yabello Ifa Boru Special Boarding School</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#faf7f0',
+              100: '#f8f5ee',
+              200: '#eceae4',
+              300: '#e5e2dc',
+              400: '#e29324',
+              500: '#de9122',
+              600: '#0d2240',
+              700: '#0f2442',
+              800: '#0b1c34',
+              900: '#0d2240',
+            },
+            ink: {
+              900: '#0d2240',
+              700: '#5c6672',
+              500: '#6e7782',
+              300: '#8b9299',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Hide scrollbar for horizontal scroll areas */
+    .no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+  </style>
+</head>
+<body class="bg-white text-ink-900 antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-50 bg-brand-600 border-b border-brand-700">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="images/logo.png" alt="Yabello Ifa Boru" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+        <span class="font-bold text-white text-base sm:text-lg">Yabello Ifa Boru</span>
+      </a>
+
+      <button id="navToggle" class="lg:hidden text-white text-2xl p-2" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="mainNav" class="hidden lg:flex">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-6 text-sm font-medium">
+          <li><a href="index.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">About</a></li>
+          <li><a href="academics.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Academics</a></li>
+          <li><a href="admissions.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Admissions</a></li>
+          <li><a href="activities.html" class="block py-2 px-3 lg:px-0 text-white border-b-2 border-orange-400">Activities</a></li>
+          <li><a href="achievements.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Achievements</a></li>
+          <li><a href="contact.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl">
+        <p class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-brand-600 mb-4">
+          <i class="fa-solid fa-people-group"></i> Beyond the Academics
+        </p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-ink-900 mb-6">
+          Life Beyond Academics: Leadership, Service, and Discovery
+        </h1>
+        <p class="text-lg text-ink-500">
+          To foster well-rounded leadership, students engage in a minimum of two co-curricular clubs,
+          with flexible opportunities to drive new initiatives.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CLUBS GRID ===================== -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Student-Led Initiatives</p>
+      <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-10">A Vibrant Ecosystem of Co-Curricular Clubs</h2>
+
+      <div class="grid grid-cols-2 gap-3">
+        <div class="bg-white border border-brand-100 rounded-xl px-4 py-3 text-sm text-ink-700 flex items-center gap-2">
+          <i class="fa-solid fa-palette text-brand-600"></i> YBS visual art and drawing club
+        </div>
+        <div class="bg-white border border-brand-100 rounded-xl px-4 py-3 text-sm text-ink-700 flex items-center gap-2">
+          <i class="fa-solid fa-video text-brand-600"></i> YBS Mini-Media club
+        </div>
+        <div class="bg-white border border-brand-100 rounded-xl px-4 py-3 text-sm text-ink-700 flex items-center gap-2">
+          <i class="fa-solid fa-hand-holding-heart text-brand-600"></i> YBS SPARK (student passion and resilience) charity club
+        </div>
+        <div class="bg-white border border-brand-100 rounded-xl px-4 py-3 text-sm text-ink-700 flex items-center gap-2">
+          <i class="fa-solid fa-futbol text-brand-600"></i> YBS Premier league
+        </div>
+        <div class="bg-white border border-brand-100 rounded-xl px-4 py-3 text-sm text-ink-700 flex items-center gap-2">
+          <i class="fa-solid fa-flask text-brand-600"></i> YBS SCIENCE AND TECHNOLOGY CLUB
+        </div>
+        <div class="bg-white border border-brand-100 rounded-xl px-4 py-3 text-sm text-ink-700 flex items-center gap-2">
+          <i class="fa-solid fa-heart-pulse text-brand-600"></i> YBS engender Health club
+        </div>
+        <div class="bg-white border border-brand-100 rounded-xl px-4 py-3 text-sm text-ink-700 flex items-center gap-2">
+          <i class="fa-solid fa-leaf text-brand-600"></i> YBS clean-environment club
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CLUB SPOTLIGHT SLIDER ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Inside Our Clubs</p>
+      <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-10">Spotlight on Student Leadership and Campus Culture</h2>
+
+      <div id="clubSlider" class="relative">
+        <!-- Track with horizontal scroll + snap -->
+        <div id="clubTrack"
+             class="flex gap-4 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-2 no-scrollbar">
+
+          <figure class="snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[calc(50%-0.5rem)]">
+            <div class="rounded-2xl overflow-hidden bg-white shadow-sm border border-brand-100">
+              <img src="images/activities/christmas.jpg" alt="Students sharing a Christmas meal at school"
+                   class="w-full h-64 sm:h-72 object-cover">
+              <figcaption class="p-5">
+                <h3 class="font-bold text-ink-900 mb-1">Christmas Celebration</h3>
+                <p class="text-sm text-ink-500">Students come together to celebrate Christmas at school.</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[calc(50%-0.5rem)]">
+            <div class="rounded-2xl overflow-hidden bg-white shadow-sm border border-brand-100">
+              <img src="images/activities/second_place_in_drawing.png" alt="A student receiving an award at a drawing competition"
+                   class="w-full h-64 sm:h-72 object-cover">
+              <figcaption class="p-5">
+                <h3 class="font-bold text-ink-900 mb-1">Second Place in Drawing</h3>
+                <p class="text-sm text-ink-500">Recognizing a student's achievement in a drawing competition.</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[calc(50%-0.5rem)]">
+            <div class="rounded-2xl overflow-hidden bg-white shadow-sm border border-brand-100">
+              <img src="images/activities/football_club.jpg" alt="Yabello students gathered with their football team"
+                   class="w-full h-64 sm:h-72 object-cover">
+              <figcaption class="p-5">
+                <h3 class="font-bold text-ink-900 mb-1">Football Club</h3>
+                <p class="text-sm text-ink-500">Students come together through football and team spirit.</p>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[calc(50%-0.5rem)]">
+            <div class="rounded-2xl overflow-hidden bg-white shadow-sm border border-brand-100">
+              <img src="images/activities/vacation.jpg" alt="Students on a group outing during vacation"
+                   class="w-full h-64 sm:h-72 object-cover">
+              <figcaption class="p-5">
+                <h3 class="font-bold text-ink-900 mb-1">Vacation Outing</h3>
+                <p class="text-sm text-ink-500">Students enjoy time together on a group outing.</p>
+              </figcaption>
+            </div>
+          </figure>
+
+        </div>
+
+        <!-- Controls -->
+        <div class="flex items-center justify-center gap-6 mt-8">
+          <button id="clubPrev" class="w-11 h-11 rounded-full border-2 border-brand-600 text-brand-700 hover:bg-brand-600 hover:text-white transition flex items-center justify-center" aria-label="Previous slide">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <div id="clubDots" class="flex gap-2"></div>
+          <button id="clubNext" class="w-11 h-11 rounded-full border-2 border-brand-600 text-brand-700 hover:bg-brand-600 hover:text-white transition flex items-center justify-center" aria-label="Next slide">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== NATIONAL EXAM PERFORMANCE ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl mb-10">
+        <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">National Examination Performance</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">Exceptional National Exam Outcomes: 2025 Cohort</h2>
+      </div>
+
+      <div class="overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-brand-600 text-white">
+              <th class="text-left px-6 py-4 font-bold">Score range</th>
+              <th class="text-left px-6 py-4 font-bold">Students</th>
+              <th class="text-left px-6 py-4 font-bold">Remarks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-b border-brand-100">
+              <td class="px-6 py-4 font-bold text-ink-900">500 – 600</td>
+              <td class="px-6 py-4 text-2xl font-bold text-brand-700">39</td>
+              <td class="px-6 py-4 text-ink-500">Summa Cum Laude (Highest Distinction / National Elite)</td>
+            </tr>
+            <tr class="bg-brand-50 border-b border-brand-100">
+              <td class="px-6 py-4 font-bold text-ink-900">450 – 499</td>
+              <td class="px-6 py-4 text-2xl font-bold text-brand-700">8</td>
+              <td class="px-6 py-4 text-ink-500">Magna Cum Laude (High Distinction)</td>
+            </tr>
+            <tr class="border-b border-brand-100">
+              <td class="px-6 py-4 font-bold text-ink-900">401 – 450</td>
+              <td class="px-6 py-4 text-2xl font-bold text-brand-700">0</td>
+              <td class="px-6 py-4 text-ink-500">Cum Laude (Honors)</td>
+            </tr>
+            <tr class="bg-brand-50">
+              <td class="px-6 py-4 font-bold text-ink-900">400 – 300</td>
+              <td class="px-6 py-4 text-2xl font-bold text-brand-700">0</td>
+              <td class="px-6 py-4 text-ink-500">Standard Pass</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <div class="woven-divider" aria-hidden="true"></div>
+  <footer class="bg-brand-900 border-t border-brand-700 py-14">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="images/logo.png" alt="Yabello Ifa Boru Logo" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+          <h3 class="font-bold text-ink-900">Yabello Ifa Boru Boarding School</h3>
+        </div>
+        <p class="text-sm text-ink-500">
+          Empowering high-achieving youth through advanced academics, leadership development, and
+          country's innovation.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm text-ink-500">
+          <li><a href="about.html" class="hover:text-brand-700 transition">About the School</a></li>
+          <li><a href="academics.html" class="hover:text-brand-700 transition">Academics &amp; Curriculum</a></li>
+          <li><a href="admissions.html" class="hover:text-brand-700 transition">Admissions</a></li>
+          <li><a href="activities.html" class="hover:text-brand-700 transition">Clubs &amp; Activities</a></li>
+          <li><a href="achievements.html" class="hover:text-brand-700 transition">Achievements</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-ink-500">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-brand-600 mt-1"></i> Yabello City, West Arsi, Oromia Region, Ethiopia</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-brand-600 mt-1"></i> +251 22 921 84</li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-brand-600 mt-1"></i> info@ifaboru-yabello.org</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-brand-100 text-center text-sm text-ink-400">
+      &copy; 2026 Yabello Ifa Boru Special Boarding School. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

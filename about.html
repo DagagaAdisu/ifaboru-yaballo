@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <title>About · Yabello Ifa Boru Special Boarding School</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#faf7f0',
+              100: '#f8f5ee',
+              200: '#eceae4',
+              300: '#e5e2dc',
+              400: '#e29324',
+              500: '#de9122',
+              600: '#0d2240',
+              700: '#0f2442',
+              800: '#0b1c34',
+              900: '#0d2240',
+            },
+            ink: {
+              900: '#0d2240',
+              700: '#5c6672',
+              500: '#6e7782',
+              300: '#8b9299',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-ink-900 antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-50 bg-brand-600 border-b border-brand-700">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="images/logo.png" alt="Yabello Ifa Boru" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+        <span class="font-bold text-white text-base sm:text-lg">Yabello Ifa Boru</span>
+      </a>
+
+      <button id="navToggle" class="lg:hidden text-white text-2xl p-2" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="mainNav" class="hidden lg:flex">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-6 text-sm font-medium">
+          <li><a href="index.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="block py-2 px-3 lg:px-0 text-white border-b-2 border-orange-400">About</a></li>
+          <li><a href="academics.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Academics</a></li>
+          <li><a href="admissions.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Admissions</a></li>
+          <li><a href="activities.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Activities</a></li>
+          <li><a href="achievements.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Achievements</a></li>
+          <li><a href="contact.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== PAGE HERO (left aligned) ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl">
+        <p class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-brand-600 mb-4">
+          <i class="fa-solid fa-building-columns"></i> About the School
+        </p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-ink-900 mb-6">
+          Investing in Oromia’s Next-Generation Leaders
+        </h1>
+        <p class="text-lg text-ink-500">
+          Established in 2021 as a premier institutional partnership between regional government and
+          Oromo community both inside and outside diasporas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== OUR STORY + SCHOOL LEADERSHIP (2 columns) ===================== -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
+
+        <!-- LEFT COLUMN: Our Story + Location + School Address -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Introduction</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-6">Our Story</h2>
+          <p class="text-lg text-ink-500 mb-10">
+            Founded as a landmark state-led initiative in 2021, Yabello Ifa Boru Special Boarding
+            Secondary School reflects the collective commitment of government and community to nurture
+            top academic talent. We are part of an elite network of seven regional boarding
+            institutions established to empower promising students through rigorous instruction,
+            transformative values, and leadership development.
+          </p>
+
+          <!-- Location -->
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Location</p>
+          <p class="text-lg text-ink-500 mb-10">
+            Our campus is located in Yabello Town, Borena, Oromia Region—providing an optimal
+            environment designed for high-level study, collaboration, and student success.
+          </p>
+
+          
+        </div>
+
+               <!-- RIGHT COLUMN: School Leadership ONLY -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Leadership</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-6">School Leadership</h2>
+
+          <div class="bg-brand-50 rounded-2xl p-8 border border-brand-100">
+
+            <!-- Row 1: Head of School -->
+            <div class="mb-6">
+              <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-2">
+                Head of School / Principal
+              </p>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-user-tie text-brand-700 text-lg"></i>
+                <h3 class="text-lg font-bold text-ink-900">Gugu Sultan Sani</h3>
+              </div>
+            </div>
+
+            <!-- Row 2: School Counselor -->
+            <div class="mb-8">
+              <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-2">
+                Academic Deputy Director
+              </p>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-user-tie text-brand-700 text-lg"></i>
+                <h3 class="text-lg font-bold text-ink-900">Regasa Chala</h3>
+              </div>
+            </div>
+            <!-- Contact info (no separator) -->
+            <div class="pt-2">
+              <p class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-3">Contact</p>
+              <ul class="space-y-2 text-sm text-ink-500">
+                <li class="flex gap-3">
+                  <i class="fa-solid fa-location-dot text-brand-600 mt-0.5"></i>
+                  Yabello Town, Borena, Oromia Region, Ethiopia
+                </li>
+                <li class="flex gap-3">
+                  <i class="fa-solid fa-phone text-brand-600 mt-0.5"></i>
+                  +251 22 921 84
+                </li>
+                <li class="flex gap-3">
+                  <i class="fa-solid fa-envelope text-brand-600 mt-0.5"></i>
+                  info@ifaboru-yabello.org
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+          <p class="text-sm text-ink-500 mt-6">
+            Meet the full leadership team below.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOUNDATION: MISSION, VISION, GOAL (3 columns, icons) ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Our Foundation</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">Mission, Vision &amp; Goal</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <!-- Mission -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100 hover:shadow-md transition">
+          <div class="w-14 h-14 rounded-2xl bg-brand-100 flex items-center justify-center mb-5">
+            <i class="fa-solid fa-bullseye text-brand-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-ink-900 mb-3">Mission</h3>
+          <p class="text-ink-500 text-sm leading-relaxed">
+            To provide Oromia's brightest youth with an elite academic foundation, instilling the
+            critical thinking, ethical leadership, and resilience required to solve complex continental
+            and global challenges.
+          </p>
+        </div>
+
+        <!-- Vision -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100 hover:shadow-md transition">
+          <div class="w-14 h-14 rounded-2xl bg-brand-100 flex items-center justify-center mb-5">
+            <i class="fa-solid fa-eye text-brand-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-ink-900 mb-3">Vision</h3>
+          <p class="text-ink-500 text-sm leading-relaxed">
+            To make Oromia a thriving source of genius by establishing a national benchmark for
+            academic innovation, producing transformative thinkers who shape the future of Ethiopia
+            and the world.
+          </p>
+        </div>
+
+        <!-- Goal -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100 hover:shadow-md transition">
+          <div class="w-14 h-14 rounded-2xl bg-brand-100 flex items-center justify-center mb-5">
+            <i class="fa-solid fa-flag-checkered text-brand-600 text-2xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-ink-900 mb-3">Goal</h3>
+          <p class="text-ink-500 text-sm leading-relaxed">
+            To launch world-class scholars who excel at top global institutions—shaping breakthrough
+            fields from space science and artificial intelligence to neuroscience, medicine, and
+            public leadership.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TEAM SLIDER (scroll-snap, accurate dots) ===================== -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Meet the Team</p>
+      <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-12">School Leadership</h2>
+
+      <div id="teamSlider" class="relative">
+        <div
+          id="teamTrack"
+          class="flex gap-4 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-2
+                 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+        >
+          <!-- Card 1 -->
+          <div class="snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[calc(25%-0.75rem)]">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-brand-100 hover:shadow-md transition h-full">
+              <div class="aspect-square bg-brand-100 flex items-center justify-center">
+                <img src="images/staff/director.png" alt="Portrait of Gugu Sultan Sani, Head of School"
+                     class="w-full h-full object-cover">
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-ink-900">Gugu Sultan Sani</h3>
+                <p class="text-sm text-brand-600 font-semibold mt-1">Head of School</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[calc(25%-0.75rem)]">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-brand-100 hover:shadow-md transition h-full">
+              <div class="aspect-square bg-brand-100 flex items-center justify-center">
+                <img src="images/staff/academic_deputy_director.png" alt="Portrait of Regasa, Academic Deputy Director"
+                     class="w-full h-full object-cover">
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-ink-900">Regasa Chala</h3>
+                <p class="text-sm text-brand-600 font-semibold mt-1">Academic Deputy Director</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[calc(25%-0.75rem)]">
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-brand-100 hover:shadow-md transition h-full">
+              <div class="aspect-square bg-brand-100 flex items-center justify-center">
+                <img src="images/staff/administrative_deputy_director.png" alt="Portrait of Megersa , Administration Deputy Director"
+                     class="w-full h-full object-cover">
+              </div>
+              <div class="p-5">
+                <h3 class="font-bold text-ink-900">Megersa Birhanu</h3>
+                <p class="text-sm text-brand-600 font-semibold mt-1">Administration Deputy Director</p>
+              </div>
+            </div>
+          </div>
+
+         
+        </div>
+
+        <!-- Controls -->
+        <div class="flex items-center justify-center gap-6 mt-8">
+          <button id="teamPrev" class="w-11 h-11 rounded-full border-2 border-brand-600 text-brand-700 hover:bg-brand-600 hover:text-white transition flex items-center justify-center" aria-label="Previous team member">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <div id="teamDots" class="flex gap-2"></div>
+          <button id="teamNext" class="w-11 h-11 rounded-full border-2 border-brand-600 text-brand-700 hover:bg-brand-600 hover:text-white transition flex items-center justify-center" aria-label="Next team member">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ONE OF SEVEN ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-10">
+        <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">One of Seven</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">
+          An Anchor of Oromia's Elite Academic Network
+        </h2>
+      </div>
+
+      <p class="text-lg text-ink-500 text-center max-w-3xl mx-auto">
+        Ifa Boru signifies the <em class="text-brand-700 font-semibold not-italic">"Light of Tomorrow"</em>—a
+        name that defines our role within Oromia's network of seven elite boarding schools. We are
+        dedicated to illuminating exceptional talent, fostering advanced STEM scholarship, and
+        brightening the future of our nation through our graduates.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <div class="woven-divider" aria-hidden="true"></div>
+  <footer class="bg-brand-900 border-t border-brand-700 py-14">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="images/logo.png" alt="Yabello Ifa Boru Logo" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+          <h3 class="font-bold text-ink-900">Yabello Ifa Boru Boarding School</h3>
+        </div>
+        <p class="text-sm text-ink-500">
+          Empowering high-achieving youth through advanced academics, leadership development, and
+          country's innovation.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm text-ink-500">
+          <li><a href="about.html" class="hover:text-brand-700 transition">About the School</a></li>
+          <li><a href="academics.html" class="hover:text-brand-700 transition">Academics &amp; Curriculum</a></li>
+          <li><a href="admissions.html" class="hover:text-brand-700 transition">Admissions</a></li>
+          <li><a href="activities.html" class="hover:text-brand-700 transition">Clubs &amp; Activities</a></li>
+          <li><a href="achievements.html" class="hover:text-brand-700 transition">Achievements</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-ink-500">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-brand-600 mt-1"></i> Yabello City, West Arsi, Oromia Region, Ethiopia</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-brand-600 mt-1"></i> +251 22 921 84</li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-brand-600 mt-1"></i> info@ifaboru-yabello.org</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-brand-100 text-center text-sm text-ink-400">
+      &copy; 2026 Yabello Ifa Boru Special Boarding School. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

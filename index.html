@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <title>Yabello Ifa Boru Special Boarding School</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+
+  <!-- Custom theme + animations -->
+  <style>
+    .hero-slide {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 1.2s ease-in-out;
+    }
+    .hero-slide.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+  </style>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#faf7f0',
+              100: '#f8f5ee',
+              200: '#eceae4',
+              300: '#e5e2dc',
+              400: '#e29324',
+              500: '#de9122',
+              600: '#0d2240',
+              700: '#0f2442',
+              800: '#0b1c34',
+              900: '#0d2240',
+            },
+            ink: {
+              900: '#0d2240',
+              700: '#5c6672',
+              500: '#6e7782',
+              300: '#8b9299',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-ink-900 antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-50 bg-brand-600 border-b border-brand-700">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="images/logo.png" alt="Yabello Ifa Boru" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+        <span class="font-bold text-white text-base sm:text-lg">Yabello Ifa Boru</span>
+      </a>
+
+      <button id="navToggle" class="lg:hidden text-white text-2xl p-2" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="mainNav" class="hidden lg:flex">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-6 text-sm font-medium">
+          <li><a href="index.html" class="block py-2 px-3 lg:px-0 text-white border-b-2 border-orange-400">Home</a></li>
+          <li><a href="about.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">About</a></li>
+          <li><a href="academics.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Academics</a></li>
+          <li><a href="admissions.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Admissions</a></li>
+          <li><a href="activities.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Activities</a></li>
+          <li><a href="achievements.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Achievements</a></li>
+          <li><a href="contact.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="heroBackground" class="relative flex items-center overflow-hidden min-h-[calc(100vh-83px)]">
+    <div class="absolute inset-0">
+      <div class="hero-slide active absolute inset-0 bg-cover bg-center" style="background-image:url('images/bg_images/bg_1.JPG')"></div>
+      <div class="hero-slide absolute inset-0 bg-cover bg-center" style="background-image:url('images/bg_images/bg_2.png')"></div>
+      <div class="hero-slide absolute inset-0 bg-cover bg-center" style="background-image:url('images/bg_images/bg_3.png')"></div>
+      <div class="hero-slide absolute inset-0 bg-cover bg-center" style="background-image:url('images/bg_images/bg_4.png')"></div>
+      <div class="hero-slide absolute inset-0 bg-cover bg-center" style="background-image:url('images/bg_images/bg_5.png')"></div>
+      <div class="absolute inset-0 pointer-events-none" style="background-color: rgba(13, 34, 64, 0.78);"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-6 py-16 lg:py-24 flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-16">
+
+      <!-- Text content -->
+      <div class="flex-1 max-w-2xl text-left">
+        <p class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-brand-400 mb-5">
+          <i class="fa-solid fa-graduation-cap"></i>
+          Yabello Ifa Boru Special Boarding School
+        </p>
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white mb-6">
+          Investing in Oromia’s Next-Generation Leaders
+        </h1>
+
+        <p class="text-lg text-brand-100 max-w-xl mb-8">
+          Ethiopia's top-ranked special boarding school, offering an accelerated STEM-focused
+          curriculum to empower high-achieving scholars for national leadership and global excellence.
+        </p>
+
+        <!-- Buttons: stacked with space on mobile, inline on desktop -->
+        <div class="flex flex-col sm:flex-row items-start gap-4 mb-14">
+          <a href="admissions.html"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-7 py-3 rounded-full transition shadow-sm">
+            Admissions &amp; Apply <i class="fa-solid fa-arrow-right text-sm"></i>
+          </a>
+          <a href="#campus"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 border-2 border-white text-white hover:bg-white/10 font-semibold px-7 py-3 rounded-full transition">
+            Explore Our Campus
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="flex flex-wrap justify-start gap-8 sm:gap-12">
+          <div class="text-left">
+            <div class="text-4xl sm:text-5xl font-bold text-brand-400" data-count-up="2021">2021</div>
+            <div class="text-xs uppercase tracking-wider text-brand-100 mt-1">Founded</div>
+          </div>
+          <div class="text-left">
+            <div class="text-4xl sm:text-5xl font-bold text-brand-400" data-count-up="3.4" data-count-decimals="1" data-count-suffix="%">3.4%</div>
+            <div class="text-xs uppercase tracking-wider text-brand-100 mt-1">Acceptance Rate</div>
+          </div>
+          <div class="text-left">
+            <div class="text-4xl sm:text-5xl font-bold text-brand-400" data-count-up="100" data-count-suffix="%">100%</div>
+            <div class="text-xs uppercase tracking-wider text-brand-100 mt-1">Top-Tier Eligibility</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- School Logo -->
+      <div class="hero-logo-wrapper" aria-hidden="true">
+        <div class="hero-logo-ring"></div>
+        <img src="images/logo.png" alt=""
+             class="hero-logo">
+      </div>
+
+    </div>
+  </section>
+
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== RESULTS ===================== -->
+  <section class="results-band py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p class="text-xs font-bold tracking-widest uppercase text-brand-400 mb-3">2026 ESSLCE Results</p>
+      <h2 class="text-3xl lg:text-4xl font-bold mb-2">Academic achievement, measured</h2>
+      <p class="results-sub mb-10">Out of 600 possible points</p>
+
+      <div class="grid grid-cols-2 gap-x-8 gap-y-10 max-w-3xl mx-auto mb-10">
+        <div>
+          <div class="result-number text-4xl sm:text-5xl font-bold" data-count-up="39">39</div>
+          <div class="result-label text-xs uppercase tracking-wider mt-2">Scored 500–600</div>
+        </div>
+        <div>
+          <div class="result-number text-4xl sm:text-5xl font-bold" data-count-up="8">8</div>
+          <div class="result-label text-xs uppercase tracking-wider mt-2">Above 450</div>
+        </div>
+        <div>
+          <div class="result-number text-4xl sm:text-5xl font-bold" data-count-up="100" data-count-suffix="%">100%</div>
+          <div class="result-label text-xs uppercase tracking-wider mt-2">Students Passed</div>
+        </div>
+        <div>
+          <div class="result-number text-4xl sm:text-5xl font-bold" data-count-up="577">577</div>
+          <div class="result-label text-xs uppercase tracking-wider mt-2">Top National Score</div>
+        </div>
+      </div>
+
+      <a href="achievements.html" class="results-link inline-flex items-center gap-2 font-semibold transition">
+        View Full Results &amp; Top Scorers <i class="fa-solid fa-arrow-right text-sm"></i>
+      </a>
+    </div>
+  </section>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== FOUNDED ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-[1.05fr_0.95fr] items-center gap-12">
+      <div>
+        <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Since 2021</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-6">
+          Founded in Vision. Driven by Commitment. Known for Excellence.
+        </h2>
+        <p class="text-ink-700 text-lg leading-relaxed mb-4">
+          Established in 2021 through a landmark collaboration between the Oromia Regional Government
+          and the local community, Yabello Ifa Boru Special Boarding Secondary School is dedicated to
+          nurturing the region's highest-achieving minds. As one of seven premier state-led boarding
+          institutions, we deliver a transformative academic environment designed to cultivate future
+          scientists, engineers, and national leaders.
+        </p>
+        <p class="text-ink-700 text-lg leading-relaxed mb-8">
+          Located in Yabello Town, Oromia, our school offers a high-rigor, immersion-based setting where
+          elite scholars transition from competitive Grade 8 entry to university excellence.
+        </p>
+        <a href="about.html" class="inline-flex items-center gap-2 text-brand-700 font-semibold border-b-2 border-brand-500 pb-1 hover:text-brand-900 transition">
+          Discover Our Mission &amp; Legacy <i class="fa-solid fa-arrow-right text-sm"></i>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4" aria-label="School statistics">
+        <div class="bento-card bento-navy">
+          <span class="bento-number text-brand-400" data-count-up="150">150</span>
+          <span class="bento-label">Grade 9 Intake, Class of 2025</span>
+        </div>
+        <div class="bento-card bento-gold">
+          <span class="bento-number" data-count-up="47">47</span>
+          <span class="bento-label">Grade 12 Graduates</span>
+        </div>
+        <div class="bento-card bento-white">
+          <span class="bento-number text-brand-500" data-count-up="4">4</span>
+          <span class="bento-label">Foreign Languages Taught</span>
+        </div>
+        <div class="bento-card bento-cream">
+          <span class="bento-number" data-count-up="3">3</span>
+          <span class="bento-label">Gold Medals, 2023 Regional Festival</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== WHY US ===================== -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Why Yabello Ifa Boru</p>
+      <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-12">
+        Advanced Academic Rigor, Holistic Growth
+      </h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-trophy"></i></div>
+          <h3 class="font-bold text-ink-900 mb-2">#3 International Olympiad on Financial Security</h3>
+          <p class="text-sm text-ink-500">
+            Performed exceptionally well in the 2025 International Olympiad on Financial Security, showcasing our students' aptitude in critical thinking, problem-solving, and financial literacy on a global stage.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-flask"></i></div>
+          <h3 class="font-bold text-ink-900 mb-2">STEM Beyond the Standard</h3>
+          <p class="text-sm text-ink-500">
+            Along side the standard curriculum,we prepare students for university-level coursework in Calculus II, Calculus III, Linear Algebra, and Physics, paired with an AI-driven IT programs.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-users"></i></div>
+          <h3 class="font-bold text-ink-900 mb-2">3.4% Acceptance Rate</h3>
+          <p class="text-sm text-ink-500">
+            One of Ethiopia's most selective boarding schools, admitting only the strongest
+            performers on the regional entrance examination.
+          </p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-book-open"></i></div>
+          <h3 class="font-bold text-ink-900 mb-2">7+ Clubs &amp; Leadership</h3>
+          <p class="text-sm text-ink-500">
+           From science and Technology clubs to visual arts and drawing clubs, students have the opportunity to explore their interests and develop leadership skills through a variety of extracurricular activities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+   
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3 text-center">Voices from Our Community</p>
+      <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-12 text-center">
+        What Students and Families Say
+      </h2>
+
+      <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-5">
+          <article class="testimonial-card">
+              <i class="fa-solid fa-quote-left quote-mark text-2xl mb-4" aria-hidden="true"></i>
+              <blockquote class="text-base italic mb-6">
+                "Our school don't just teach us academics, but also how to be responsible and independent. The teachers are always available, and the STEM labs feel like a university campus. They also help us persue our passion in drawing and arts. I am grateful for the opportunity to be part of this school."
+              </blockquote>
+              <div class="testimonial-byline">
+                <div class="font-bold text-ink-900">Abdisa Tulu</div>
+                <div class="text-sm text-brand-600 font-semibold">Class of 2026</div>
+              </div>
+          </article>
+
+          <article class="testimonial-card">
+              <i class="fa-solid fa-quote-left quote-mark text-2xl mb-4" aria-hidden="true"></i>
+              <blockquote class="text-base italic mb-6">
+                "Boarding life taught me discipline and independence. The teachers are always available,
+                and the STEM labs feel like a university campus."
+              </blockquote>
+              <div class="testimonial-byline">
+                <div class="font-bold text-ink-900">Hawi Bekele</div>
+                <div class="text-sm text-brand-600 font-semibold">Class of 2025, #3 Regionally</div>
+              </div>
+          </article>
+
+          <article class="testimonial-card">
+              <i class="fa-solid fa-quote-left quote-mark text-2xl mb-4" aria-hidden="true"></i>
+              <blockquote class="text-base italic mb-6">
+                "The community here is like a family. My daughter has grown not only academically but as
+                a leader. We are so grateful for this school."
+              </blockquote>
+              <div class="testimonial-byline">
+                <div class="font-bold text-ink-900">Fatuma Ahmed</div>
+                <div class="text-sm text-brand-600 font-semibold">Parent, Grade 11</div>
+              </div>
+          </article>
+
+          <article class="testimonial-card">
+              <i class="fa-solid fa-quote-left quote-mark text-2xl mb-4" aria-hidden="true"></i>
+              <blockquote class="text-base italic mb-6">
+                "It's amazing to see how much my son has grown in just a year. The teachers are supportive, and the school provides a well-rounded education that prepares students for the future."
+              </blockquote>
+              <div class="testimonial-byline">
+                <div class="font-bold text-ink-900">Tulu Bayu</div>
+                <div class="text-sm text-brand-600 font-semibold">Parent</div>
+              </div>
+          </article>
+      </div>
+    </div>
+  </section>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== CAMPUS GALLERY ===================== -->
+  <section id="campus" class="py-16 lg:py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">A Glimpse of Campus Life</p>
+      <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-10">Around the School</h2>
+
+      <div class="relative">
+        <div id="galleryViewport" class="overflow-hidden" aria-label="Campus gallery">
+          <div id="galleryTrack" class="flex transition-transform duration-500 ease-in-out">
+            <figure class="gallery-slide flex-shrink-0 px-2">
+              <div class="overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm">
+                <img src="images/competetion_img_1.png" alt="Students at olympiad" class="w-full h-56 sm:h-64 object-cover">
+                <figcaption class="bg-white p-4 text-sm text-ink-500 font-medium border-t-2 border-brand-500">
+                  Yabello Students who won
+                </figcaption>
+              </div>
+            </figure>
+            <figure class="gallery-slide flex-shrink-0 px-2">
+              <div class="overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm">
+                <img src="images/campus_facilities/lab.jpg" alt="Laboratory" class="w-full h-56 sm:h-64 object-cover">
+                <figcaption class="bg-white p-4 text-sm text-ink-500 font-medium border-t-2 border-brand-500">
+                  Laboratory for STEM education
+                </figcaption>
+              </div>
+            </figure>
+            <figure class="gallery-slide flex-shrink-0 px-2">
+              <div class="overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm">
+                <img src="images/campus_facilities/cafe.jpg" alt="Cafeteria" class="w-full h-56 sm:h-64 object-cover">
+                <figcaption class="bg-white p-4 text-sm text-ink-500 font-medium border-t-2 border-brand-500">
+                  Student Cafeteria for healthy meals
+                </figcaption>
+              </div>
+            </figure>
+            <figure class="gallery-slide flex-shrink-0 px-2">
+              <div class="overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm">
+                <img src="images/wide_image.png" alt="Around the school" class="w-full h-56 sm:h-64 object-cover">
+                <figcaption class="bg-white p-4 text-sm text-ink-500 font-medium border-t-2 border-brand-500">
+                  President Shimelis Abdisa along with other officials
+                </figcaption>
+              </div>
+            </figure>
+            <figure class="gallery-slide flex-shrink-0 px-2">
+              <div class="overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm">
+                <img src="images/campus_facilities/clinic.jpg" alt="Clinic" class="w-full h-56 sm:h-64 object-cover">
+                <figcaption class="bg-white p-4 text-sm text-ink-500 font-medium border-t-2 border-brand-500">
+                  Student Health Clinic
+                </figcaption>
+              </div>
+            </figure>
+            <figure class="gallery-slide flex-shrink-0 px-2">
+              <div class="overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm">
+                <img src="images/campus_facilities/library.jpg" alt="Library" class="w-full h-56 sm:h-64 object-cover">
+                <figcaption class="bg-white p-4 text-sm text-ink-500 font-medium border-t-2 border-brand-500">
+                  Student Library
+                </figcaption>
+              </div>
+            </figure>
+
+            <figure class="gallery-slide flex-shrink-0 px-2">
+              <div class="overflow-hidden rounded-2xl border border-brand-100 bg-white shadow-sm">
+                <img src="images/school_entrance.png" alt="School Entrance" class="w-full h-56 sm:h-64 object-cover">
+                <figcaption class="bg-white p-4 text-sm text-ink-500 font-medium border-t-2 border-brand-500">
+                  School Entrance
+                </figcaption>
+              </div>
+            </figure>
+          </div>
+        </div>
+
+        <div class="pointer-events-none absolute inset-y-0 left-0 right-0 z-10 flex items-center justify-between px-1">
+          <button id="galleryPrev" type="button" class="gallery-arrow w-11 h-11 rounded-full border flex items-center justify-center transition" aria-label="Previous campus image">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button id="galleryNext" type="button" class="gallery-arrow w-11 h-11 rounded-full border flex items-center justify-center transition" aria-label="Next campus image">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+        <div id="galleryDots" class="flex items-center justify-center gap-2 mt-6" aria-label="Choose campus image"></div>
+      </div>
+    </div>
+  </section>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== ADMISSIONS CTA ===================== -->
+  <section class="admissions-band bg-brand-900 py-16 lg:py-24">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <p class="text-xs font-bold tracking-widest uppercase text-brand-400 mb-3">Begin your journey</p>
+      <h2 class="text-3xl lg:text-4xl font-bold text-white mb-3">Admissions</h2>
+      <h3 class="text-xl text-white font-normal mb-6">
+        Highly Selective Admissions: A 3.4% Acceptance Rate
+      </h3>
+      <p class="admissions-subcopy max-w-2xl mx-auto mb-8">
+        We select the region's most promising minds through a rigorous multistage process starting at
+        Grade 8 with (99+) and (98+) percentiles for male and female students on regional exam
+        respectively. Discover the qualifications and steps required to join our community.
+      </p>
+      <a href="admissions.html"
+         class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-semibold px-7 py-3 rounded-full transition shadow-sm">
+        View Admissions Process <i class="fa-solid fa-arrow-right text-sm"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <div class="woven-divider" aria-hidden="true"></div>
+  <footer class="bg-brand-900 border-t border-brand-700 py-14">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="images/logo.png" alt="Yabello Ifa Boru Logo" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+          <h3 class="font-bold text-ink-900">Yabello Ifa Boru Boarding School</h3>
+        </div>
+        <p class="text-sm text-ink-500">
+          Empowering high-achieving youth through advanced academics, leadership development, and
+          country's innovation.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm text-ink-500">
+          <li><a href="about.html" class="hover:text-brand-700 transition">About the School</a></li>
+          <li><a href="academics.html" class="hover:text-brand-700 transition">Academics &amp; Curriculum</a></li>
+          <li><a href="admissions.html" class="hover:text-brand-700 transition">Admissions</a></li>
+          <li><a href="activities.html" class="hover:text-brand-700 transition">Clubs &amp; Activities</a></li>
+          <li><a href="achievements.html" class="hover:text-brand-700 transition">Achievements</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-ink-500">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-brand-600 mt-1"></i> Yabello City, Borena, Oromia Region, Ethiopia</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-brand-600 mt-1"></i> +251 22 921 84</li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-brand-600 mt-1"></i> info@ifaboru-yabello.org</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-brand-100 text-center text-sm text-ink-400">
+      &copy; 2026 Yabello Ifa Boru Special Boarding School. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const counters = Array.from(document.querySelectorAll('[data-count-up]'));
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function animateCounter(counter) {
+        const target = Number(counter.dataset.countUp);
+        const decimals = Number(counter.dataset.countDecimals || 0);
+        const suffix = counter.dataset.countSuffix || '';
+
+        if (reducedMotion) {
+          counter.textContent = `${target.toFixed(decimals)}${suffix}`;
+          return;
+        }
+
+        const duration = 1400;
+        let startTime;
+
+        function updateCounter(timestamp) {
+          if (startTime === undefined) startTime = timestamp;
+          const progress = Math.min((timestamp - startTime) / duration, 1);
+          const easedProgress = 1 - Math.pow(1 - progress, 3);
+          counter.textContent = `${(target * easedProgress).toFixed(decimals)}${suffix}`;
+          if (progress < 1) requestAnimationFrame(updateCounter);
+        }
+
+        requestAnimationFrame(updateCounter);
+      }
+
+      if ('IntersectionObserver' in window) {
+        const counterObserver = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              animateCounter(entry.target);
+              counterObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.5 });
+        counters.forEach(counter => counterObserver.observe(counter));
+      } else {
+        counters.forEach(animateCounter);
+      }
+
+      const heroSlides = Array.from(document.querySelectorAll('#heroBackground .hero-slide'));
+      let heroIndex = 0;
+
+      if (heroSlides.length > 1) {
+        setInterval(() => {
+          heroSlides[heroIndex].classList.remove('active');
+          heroIndex = (heroIndex + 1) % heroSlides.length;
+          heroSlides[heroIndex].classList.add('active');
+        }, 5000);
+      }
+
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <title>Academics · Yabello Ifa Boru Special Boarding School</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#faf7f0',
+              100: '#f8f5ee',
+              200: '#eceae4',
+              300: '#e5e2dc',
+              400: '#e29324',
+              500: '#de9122',
+              600: '#0d2240',
+              700: '#0f2442',
+              800: '#0b1c34',
+              900: '#0d2240',
+            },
+            ink: {
+              900: '#0d2240',
+              700: '#5c6672',
+              500: '#6e7782',
+              300: '#8b9299',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-ink-900 antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-50 bg-brand-600 border-b border-brand-700">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="images/logo.png" alt="Yabello Ifa Boru" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+        <span class="font-bold text-white text-base sm:text-lg">Yabello Ifa Boru</span>
+      </a>
+
+      <button id="navToggle" class="lg:hidden text-white text-2xl p-2" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="mainNav" class="hidden lg:flex">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-6 text-sm font-medium">
+          <li><a href="index.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">About</a></li>
+          <li><a href="academics.html" class="block py-2 px-3 lg:px-0 text-white border-b-2 border-orange-400">Academics</a></li>
+          <li><a href="admissions.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Admissions</a></li>
+          <li><a href="activities.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Activities</a></li>
+          <li><a href="achievements.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Achievements</a></li>
+          <li><a href="contact.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== PAGE HERO (left aligned) ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl">
+        <p class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-brand-600 mb-4">
+          <i class="fa-solid fa-book-open"></i> Academics
+        </p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-ink-900 mb-6">
+          An Enriched Academic Framework Beyond National Benchmarks
+        </h1>
+        <p class="text-lg text-ink-500">
+          Advanced STEM specialization, experiential lab learning,  programming languages,
+        and university-aligned coursework.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CURRICULUM + IT/MATHS/PHYSICS (one row, two columns) ===================== -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+
+        <!-- LEFT COLUMN: Key Pillars (list, no cards, no icons except tick) -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Curriculum</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-8">Key Pillars of Our Curriculum</h2>
+
+          <ul class="space-y-5">
+            <li class="flex gap-3">
+              <i class="fa-solid fa-check text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Enriched National Framework:</strong> We fulfill the national standard covering over 300 core chapters across Grades 9–12, by enriching textbooks and modules.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-check text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Institutional Standard Note:</strong> Though AP and IB diplomas are not offered, our curriculum meets equivalent academic rigor through specialized college-level enriched textbooks.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-check text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Multilingual Fluency:</strong> English being medium of instruction, we offer four years of study in three global languages: Arabic, Chinese, and French.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-check text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Modernized National Subjects:</strong> Aligned with the latest Ministry of Education standards, our 8-subject core integrates practical study in Agriculture.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-check text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Specialized Upper-Level Streams:</strong> Following a comprehensive sophomore foundation, students specialize in either the Natural Science or Social Science Streams starting in Grade 11.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-check text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Area Studies:</strong> A unique subject, Geopolitics of the Horn of Africa, is offered to all Natural and Social Science students.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-check text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Regional Strategic Context:</strong> All upper-level scholars complete Area Studies: Geopolitics of the Horn of Africa to build deep political, economic, and regional awareness.
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- RIGHT COLUMN: IT, Maths & Physics (different tinted background) -->
+        <div class="bg-brand-50 rounded-2xl p-8 border border-brand-100">
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">IT, Maths &amp; Physics</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-4">Ahead of the National Standard</h2>
+          <p class="text-ink-500 mb-8">
+            While the national curriculum ends with Calculus I in Grade 12, our specialized STEM track
+            incorporates early college-level acceleration across mathematics, physics, and modern
+            computer science.
+          </p>
+
+          <div class="space-y-6">
+
+            <!-- Mathematics -->
+            <div>
+              <h3 class="text-lg font-bold text-ink-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-square-root-variable text-brand-600"></i> Mathematics
+              </h3>
+              <ul class="space-y-2 text-sm text-ink-500 ml-6">
+                <li class="flex gap-2">
+                  <i class="fa-solid fa-angle-right text-brand-600 mt-1 shrink-0"></i>
+                  <span><strong class="text-ink-700">Calculus II &amp; III:</strong> Integration techniques, infinite sequences and series, multivariable calculus, vector calculus, and spatial applications.</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="fa-solid fa-angle-right text-brand-600 mt-1 shrink-0"></i>
+                  <span><strong class="text-ink-700">Linear Algebra:</strong> Matrices, determinants, systems of linear equations, vector spaces, and eigenvalues/eigenvectors.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Physics -->
+            <div>
+              <h3 class="text-lg font-bold text-ink-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-atom text-brand-600"></i> Physics
+              </h3>
+              <ul class="space-y-2 text-sm text-ink-500 ml-6">
+                <li class="flex gap-2">
+                  <i class="fa-solid fa-angle-right text-brand-600 mt-1 shrink-0"></i>
+                  <span><strong class="text-ink-700">Mechanics II:</strong> 2D/3D kinematics, work-energy theorems, momentum, and rotational dynamics.</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="fa-solid fa-angle-right text-brand-600 mt-1 shrink-0"></i>
+                  <span><strong class="text-ink-700">Electricity &amp; Magnetism I:</strong> Coulomb's law, electric fields, Gauss's law, and DC circuits.</span>
+                </li>
+                <li class="flex gap-2">
+                  <i class="fa-solid fa-angle-right text-brand-600 mt-1 shrink-0"></i>
+                  <span><strong class="text-ink-700">Modern Physics:</strong> Principles of special relativity, atomic structure, and quantum phenomena.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Computing & IT -->
+            <div>
+              <h3 class="text-lg font-bold text-ink-900 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-laptop-code text-brand-600"></i> Computing &amp; IT
+              </h3>
+              <ul class="space-y-2 text-sm text-ink-500 ml-6">
+                <li class="flex gap-2">
+                  <i class="fa-solid fa-angle-right text-brand-600 mt-1 shrink-0"></i>
+                  <span><strong class="text-ink-700">Programming &amp; Software Development:</strong> Core Python programming, algorithm design, artificial intelligence fundamentals, and machine learning architectures.</span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+          <div class="mt-6 pt-6 border-t border-brand-200">
+            <p class="text-sm text-ink-500">
+              <strong class="text-ink-900">Purpose:</strong> Prepares students for top-tier global university STEM degree programs, honing advanced analytical reasoning, computational thinking, and complex problem-solving abilities.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LAB + GRADING (one row, two columns) ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-8">
+
+        <!-- Laboratory-Supported Subjects -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100">
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Practical &amp; Experiential Learning</p>
+          <h2 class="text-2xl lg:text-3xl font-bold text-ink-900 mb-4">Laboratory-Supported Subjects</h2>
+          <p class="text-ink-500 text-sm leading-relaxed mb-6">
+            Demonstrating our commitment to practical science and technology, laboratory work makes up
+            <strong class="text-ink-900">25%</strong> of the evaluation in Mathematics, Physics, Chemistry,
+            Biology, and IT. Complementing this, our STEM Center trains students in project-based
+            robotics, 3D design, and modern electronics.
+          </p>
+
+          <div class="flex flex-wrap gap-2">
+            <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-100 text-ink-700 text-sm px-3 py-1.5 rounded-full">
+              <i class="fa-solid fa-dna text-brand-600"></i> Biology
+            </span>
+            <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-100 text-ink-700 text-sm px-3 py-1.5 rounded-full">
+              <i class="fa-solid fa-flask text-brand-600"></i> Chemistry
+            </span>
+            <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-100 text-ink-700 text-sm px-3 py-1.5 rounded-full">
+              <i class="fa-solid fa-atom text-brand-600"></i> Physics
+            </span>
+            <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-100 text-ink-700 text-sm px-3 py-1.5 rounded-full">
+              <i class="fa-solid fa-square-root-variable text-brand-600"></i> Mathematics
+            </span>
+            <span class="inline-flex items-center gap-2 bg-brand-50 border border-brand-100 text-ink-700 text-sm px-3 py-1.5 rounded-full">
+              <i class="fa-solid fa-laptop-code text-brand-600"></i> Information Technology (IT)
+            </span>
+          </div>
+        </div>
+
+        <!-- Grading System -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100">
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Evaluation</p>
+          <h2 class="text-2xl lg:text-3xl font-bold text-ink-900 mb-6">Grading System</h2>
+
+          <div class="overflow-hidden rounded-xl border border-brand-100">
+            <table class="w-full text-sm">
+              <tbody>
+                <tr class="bg-brand-50">
+                  <td class="px-4 py-2.5 font-bold text-ink-900 w-28">97+</td>
+                  <td class="px-4 py-2.5 text-ink-500">Exceptional</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-2.5 font-bold text-ink-900">93 – 96</td>
+                  <td class="px-4 py-2.5 text-ink-500">Outstanding</td>
+                </tr>
+                <tr class="bg-brand-50">
+                  <td class="px-4 py-2.5 font-bold text-ink-900">90 – 92</td>
+                  <td class="px-4 py-2.5 text-ink-500">Excellent</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-2.5 font-bold text-ink-900">87 – 89</td>
+                  <td class="px-4 py-2.5 text-ink-500">Very Good</td>
+                </tr>
+                <tr class="bg-brand-50">
+                  <td class="px-4 py-2.5 font-bold text-ink-900">83 – 86</td>
+                  <td class="px-4 py-2.5 text-ink-500">Good</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-2.5 font-bold text-ink-900">80 – 82</td>
+                  <td class="px-4 py-2.5 text-ink-500">Solid (Minimum Continuation Threshold)</td>
+                </tr>
+                <tr class="bg-brand-50">
+                  <td class="px-4 py-2.5 font-bold text-ink-900">78 – 79</td>
+                  <td class="px-4 py-2.5 text-ink-500">Unsatisfactory (Reassessment Required)</td>
+                </tr>
+                <tr>
+                  <td class="px-4 py-2.5 font-bold text-ink-900">74 – 77</td>
+                  <td class="px-4 py-2.5 text-ink-500">Poor (Final Warning Issued)</td>
+                </tr>
+                <tr class="bg-brand-50">
+                  <td class="px-4 py-2.5 font-bold text-ink-900">73 &amp; below</td>
+                  <td class="px-4 py-2.5 text-ink-500">Dismissal from school</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <div class="woven-divider" aria-hidden="true"></div>
+  <footer class="bg-brand-900 border-t border-brand-700 py-14">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="images/logo.png" alt="Yabello Ifa Boru Logo" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+          <h3 class="font-bold text-ink-900">Yabello Ifa Boru Boarding School</h3>
+        </div>
+        <p class="text-sm text-ink-500">
+          Empowering high-achieving youth through advanced academics, leadership development, and
+          country's innovation.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm text-ink-500">
+          <li><a href="about.html" class="hover:text-brand-700 transition">About the School</a></li>
+          <li><a href="academics.html" class="hover:text-brand-700 transition">Academics &amp; Curriculum</a></li>
+          <li><a href="admissions.html" class="hover:text-brand-700 transition">Admissions</a></li>
+          <li><a href="activities.html" class="hover:text-brand-700 transition">Clubs &amp; Activities</a></li>
+          <li><a href="achievements.html" class="hover:text-brand-700 transition">Achievements</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-ink-500">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-brand-600 mt-1"></i> Yabello City, West Arsi, Oromia Region, Ethiopia</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-brand-600 mt-1"></i> +251 22 921 84</li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-brand-600 mt-1"></i> info@ifaboru-yabello.org</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-brand-100 text-center text-sm text-ink-400">
+      &copy; 2026 Yabello Ifa Boru Special Boarding School. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

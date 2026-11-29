@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <title>Achievements · Yabello Ifa Boru Special Boarding School</title>
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/theme.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#faf7f0',
+              100: '#f8f5ee',
+              200: '#eceae4',
+              300: '#e5e2dc',
+              400: '#e29324',
+              500: '#de9122',
+              600: '#0d2240',
+              700: '#0f2442',
+              800: '#0b1c34',
+              900: '#0d2240',
+            },
+            ink: {
+              900: '#0d2240',
+              700: '#5c6672',
+              500: '#6e7782',
+              300: '#8b9299',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-ink-900 antialiased">
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="sticky top-0 z-50 bg-brand-600 border-b border-brand-700">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="images/logo.png" alt="Yabello Ifa Boru" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+        <span class="font-bold text-white text-base sm:text-lg">Yabello Ifa Boru</span>
+      </a>
+
+      <button id="navToggle" class="lg:hidden text-white text-2xl p-2" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav id="mainNav" class="hidden lg:flex">
+        <ul class="flex flex-col lg:flex-row lg:items-center gap-1 lg:gap-6 text-sm font-medium">
+          <li><a href="index.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Home</a></li>
+          <li><a href="about.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">About</a></li>
+          <li><a href="academics.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Academics</a></li>
+          <li><a href="admissions.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Admissions</a></li>
+          <li><a href="activities.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Activities</a></li>
+          <li><a href="achievements.html" class="block py-2 px-3 lg:px-0 text-white border-b-2 border-orange-400">Achievements</a></li>
+          <li><a href="contact.html" class="block py-2 px-3 lg:px-0 text-white/90 hover:text-white transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="woven-divider" aria-hidden="true"></div>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl">
+        <p class="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-brand-600 mb-4">
+          <i class="fa-solid fa-trophy"></i> Academic Excellence &amp; Achievements
+        </p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-ink-900 mb-6">
+          Ethiopia's Highest-Ranking Academic Institution, 2025
+        </h1>
+        <p class="text-lg text-ink-500">
+          Recognized nationally for unmatched pass rates, mean score averages.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== THREE HIGHLIGHT CARDS ===================== -->
+  <section class="py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100">
+          <div class="w-12 h-12 rounded-xl bg-brand-100 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-percent text-brand-600 text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-ink-900 mb-3">100% Pass Rate Benchmark</h3>
+          <p class="text-ink-500 text-sm leading-relaxed">
+            One of only 50 secondary schools nationwide to achieve a 100% student pass rate on the
+            national examination.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100">
+          <div class="w-12 h-12 rounded-xl bg-brand-100 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-chart-line text-brand-600 text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-ink-900 mb-3">Unmatched National Performance</h3>
+          <p class="text-ink-500 text-sm leading-relaxed">
+            While only 8.2% of candidates nationwide achieved 300+ points on the ESSLCE, 100% of
+            Yabello Ifa Boru students scored 450 or higher—setting an unprecedented national benchmark.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100">
+          <div class="w-12 h-12 rounded-xl bg-brand-100 flex items-center justify-center mb-4">
+            <i class="fa-solid fa-medal text-brand-600 text-xl"></i>
+          </div>
+          <h3 class="text-xl font-bold text-ink-900 mb-3">3rd Place Financial Security Olympiad</h3>
+          <p class="text-ink-500 text-sm leading-relaxed">
+            3rd place internationally and 1st in Africa at the 2025 Financial Security Olympiad, Russia.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HISTORIC NATIONAL STANDINGS ===================== -->
+  <section class="bg-brand-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl mb-10">
+        <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Historic National Standings</p>
+        <h2 class="text-3xl lg:text-4xl font-bold text-ink-900">
+          Ethiopian Secondary School Leaving Certificate Examination (ESSLCE) Top Performers
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100">
+          <i class="fa-solid fa-award text-3xl text-brand-600 mb-5" aria-hidden="true"></i>
+          <h3 class="text-xl font-bold text-ink-900 mb-2">Junadin Habib Mohammed</h3>
+          <p class="text-3xl font-bold text-brand-700 mb-2">571/600</p>
+          <p class="text-sm text-ink-500">Class of 2025</p>
+        </article>
+        <article class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100">
+          <i class="fa-solid fa-award text-3xl text-brand-600 mb-5" aria-hidden="true"></i>
+          <h3 class="text-xl font-bold text-ink-900 mb-2">Jewaro Haji Hayato</h3>
+          <p class="text-3xl font-bold text-brand-700 mb-2">577/600</p>
+          <p class="text-sm text-ink-500">Class of 2026</p>
+        </article>
+        <article class="bg-white rounded-2xl p-8 shadow-sm border border-brand-100">
+          <i class="fa-solid fa-award text-3xl text-brand-600 mb-5" aria-hidden="true"></i>
+          <h3 class="text-xl font-bold text-ink-900 mb-2">Abdisa Tulu Bayu</h3>
+          <p class="text-3xl font-bold text-brand-700 mb-2">571/600</p>
+          <p class="text-sm text-ink-500">Class of 2026</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RECOGNITIONS + STUDENT PROGRAMS ===================== -->
+  <section class="py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16">
+
+        <!-- LEFT: Recognitions (medal list) -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Recognitions</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-8">Awards &amp; Distinctions</h2>
+
+          <ul class="space-y-4">
+            <li class="flex gap-3">
+              <i class="fa-solid fa-medal text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Historic National Exam Achievements:</strong> Junadin Habib Mohammed scored 571/600 in the class of 2025. Jewaro Haji Hayato scored 577/600 and Abdisa Tulu Bayu scored 571/600 in the class of 2026.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-medal text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Government Recognition:</strong> Honored by government officials as one of the elite few schools nationwide where 100% of candidates passed the 2025 University Entrance Examination.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-medal text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Flawless Graduation Rate:</strong> Maintained a perfect 100% success record in the national examination that determines high school graduation in Ethiopia.
+              </span>
+            </li>
+            
+            <li class="flex gap-3">
+              <i class="fa-solid fa-medal text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Regional Championship Leaders:</strong> Named overall champion of the 2023 Oromia Regional Educational Festival at Adama Science and Technology University, winning 7 gold medals competing against 50+ elite schools.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-medal text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Consistent State-Level Dominance:</strong> Selected 16 students to represent the academy at the Oromia Regional Festival's state-level academic competition for 3 consecutive years, with 9 students placing consistently in the top three.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-medal text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Athletic Honors:</strong> Won Gold in the Athletics category at the 2022 Regional Boarding School Festival.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-medal text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">Multi-Disciplinary Gold Medals:</strong> Earned Gold medals across Robotics, Dance, and Music at the 2024 Regional Festival.
+              </span>
+            </li>
+            <li class="flex gap-3">
+              <i class="fa-solid fa-medal text-brand-600 mt-1 shrink-0"></i>
+              <span class="text-ink-500">
+                <strong class="text-ink-900">STEM &amp; Academic Quiz Victories:</strong> Secured Gold in STEM, Athletics, and Academic Quiz &amp; Answer competitions in 2024.
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- RIGHT: Student Programs (subtle cards, no icons) -->
+        <div>
+          <p class="text-xs font-bold tracking-widest uppercase text-brand-600 mb-3">Student Programs</p>
+          <h2 class="text-3xl lg:text-4xl font-bold text-ink-900 mb-8">Beyond the Classroom</h2>
+
+          <div class="space-y-4">
+
+          
+
+            <div class="bg-brand-50 border border-brand-100 rounded-xl p-5">
+              <h3 class="font-bold text-ink-900 mb-2">Addis Coder Summer Camp</h3>
+              <p class="text-sm text-ink-500">
+                Selected 1 scholar for the competitive 2025 algorithms and advanced programming initiative.
+              </p>
+            </div>
+
+            <div class="bg-brand-50 border border-brand-100 rounded-xl p-5">
+              <h3 class="font-bold text-ink-900 mb-2">INSA Cyber Talent Summer Camp</h3>
+              <p class="text-sm text-ink-500">
+                Selected 7 students in 2023 and 2 in 2024; three scholars completed full certification,
+                earning official credentials and recruitment eligibility for national cybersecurity roles.
+              </p>
+            </div>
+
+            <div class="bg-brand-50 border border-brand-100 rounded-xl p-5">
+              <h3 class="font-bold text-ink-900 mb-2">Brighter Generation Program</h3>
+              <p class="text-sm text-ink-500">
+                A competitive STEM &amp; computing mentorship at Arsi University directed by visiting
+                U.S. professors—selecting 6 scholars in 2024 and 3 in 2025.
+              </p>
+            </div>
+
+            <div class="bg-brand-50 border border-brand-100 rounded-xl p-5">
+              <h3 class="font-bold text-ink-900 mb-2">International Financial Security Olympiad, Russia </h3>
+              <p class="text-sm text-ink-500">
+                Secured 3rd place internationally and 1st in Africa at the 2025 Financial Security Olympiad, Russia.
+              </p>
+
+          </div>
+
+          <div class="bg-brand-50 border border-brand-100 rounded-xl p-5">
+              <h3 class="font-bold text-ink-900 mb-2">Founded Clubs </h3>
+              <p class="text-sm text-ink-500">
+                Inspired students to follow their passions by founding the school's club ranging from STEM to arts. 
+              </p>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- ===================== FOOTER ===================== -->
+  <div class="woven-divider" aria-hidden="true"></div>
+  <footer class="bg-brand-900 border-t border-brand-700 py-14">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="images/logo.png" alt="Yabello Ifa Boru Logo" class="h-12 w-12 object-contain rounded-lg bg-brand-50 p-1">
+          <h3 class="font-bold text-ink-900">Yabello Ifa Boru Boarding School</h3>
+        </div>
+        <p class="text-sm text-ink-500">
+          Empowering high-achieving youth through advanced academics, leadership development, and
+          country's innovation.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Explore</h4>
+        <ul class="space-y-2 text-sm text-ink-500">
+          <li><a href="about.html" class="hover:text-brand-700 transition">About the School</a></li>
+          <li><a href="academics.html" class="hover:text-brand-700 transition">Academics &amp; Curriculum</a></li>
+          <li><a href="admissions.html" class="hover:text-brand-700 transition">Admissions</a></li>
+          <li><a href="activities.html" class="hover:text-brand-700 transition">Clubs &amp; Activities</a></li>
+          <li><a href="achievements.html" class="hover:text-brand-700 transition">Achievements</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-bold uppercase tracking-widest text-brand-600 mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-ink-500">
+          <li class="flex gap-3"><i class="fa-solid fa-location-dot text-brand-600 mt-1"></i> Yabello City, West Arsi, Oromia Region, Ethiopia</li>
+          <li class="flex gap-3"><i class="fa-solid fa-phone text-brand-600 mt-1"></i> +251 22 921 84</li>
+          <li class="flex gap-3"><i class="fa-solid fa-envelope text-brand-600 mt-1"></i> info@ifaboru-yabello.org</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-brand-100 text-center text-sm text-ink-400">
+      &copy; 2026 Yabello Ifa Boru Special Boarding School. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
