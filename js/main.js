@@ -29,6 +29,60 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  function enableMouseDrag(track) {
+    let pointerId = null;
+    let startX = 0;
+    let startScrollLeft = 0;
+    let dragged = false;
+    let previousScrollBehavior = '';
+
+    track.addEventListener('pointerdown', event => {
+      if (event.pointerType !== 'mouse' || event.button !== 0 || event.target.closest('button, a')) return;
+
+      pointerId = event.pointerId;
+      startX = event.clientX;
+      startScrollLeft = track.scrollLeft;
+      dragged = false;
+      previousScrollBehavior = track.style.scrollBehavior;
+      track.style.scrollBehavior = 'auto';
+      track.style.cursor = 'grabbing';
+      track.setPointerCapture(pointerId);
+    });
+
+    track.addEventListener('pointermove', event => {
+      if (event.pointerId !== pointerId) return;
+
+      const distance = event.clientX - startX;
+      if (Math.abs(distance) > 5) dragged = true;
+      if (dragged) {
+        track.scrollLeft = startScrollLeft - distance;
+        event.preventDefault();
+      }
+    });
+
+    function endDrag(event) {
+      if (event.pointerId !== pointerId) return;
+
+      const wasDragged = dragged;
+      if (track.hasPointerCapture(pointerId)) track.releasePointerCapture(pointerId);
+      pointerId = null;
+      dragged = false;
+      track.style.scrollBehavior = previousScrollBehavior;
+      track.style.cursor = '';
+      if (event.type === 'pointerup' && wasDragged) track.dataset.dragged = 'true';
+    }
+
+    track.addEventListener('pointerup', endDrag);
+    track.addEventListener('pointercancel', endDrag);
+    track.addEventListener('click', event => {
+      if (track.dataset.dragged !== 'true') return;
+
+      event.preventDefault();
+      event.stopPropagation();
+      delete track.dataset.dragged;
+    }, true);
+  }
+
   /* ---------- SLIDER IMAGE PREVIEW ---------- */
   const sliderImages = Array.from(document.querySelectorAll('[id$="Track"] img'));
   const heroSlides = Array.from(document.querySelectorAll('#heroBackground .hero-slide'));
@@ -120,6 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const slides = Array.from(track.children);
     let dots = [];
+    enableMouseDrag(track);
 
     function visibleCount() {
       if (!slides.length) return 1;
@@ -170,8 +225,14 @@ document.addEventListener('DOMContentLoaded', () => {
       track.scrollTo({ left: target * slideW, behavior: 'smooth' });
     }
 
-    nextBtn.addEventListener('click', () => scrollToPage(currentPage() + 1));
-    prevBtn.addEventListener('click', () => scrollToPage(currentPage() - 1));
+    nextBtn.addEventListener('click', () => {
+      const lastPage = Math.max(0, slides.length - visibleCount());
+      scrollToPage(currentPage() >= lastPage ? 0 : currentPage() + 1);
+    });
+    prevBtn.addEventListener('click', () => {
+      const lastPage = Math.max(0, slides.length - visibleCount());
+      scrollToPage(currentPage() <= 0 ? lastPage : currentPage() - 1);
+    });
 
     let scrollRaf = null;
     track.addEventListener('scroll', () => {
@@ -204,6 +265,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const slides = Array.from(track.children);
     let dots = [];
+    enableMouseDrag(track);
 
     const visibleCount = () => {
       const slideW = slides[0].getBoundingClientRect().width;
@@ -250,8 +312,14 @@ document.addEventListener('DOMContentLoaded', () => {
       track.scrollTo({ left: target * slideW, behavior: 'smooth' });
     };
 
-    nextBtn.addEventListener('click', () => scrollToPage(currentPage() + 1));
-    prevBtn.addEventListener('click', () => scrollToPage(currentPage() - 1));
+    nextBtn.addEventListener('click', () => {
+      const lastPage = Math.max(0, slides.length - visibleCount());
+      scrollToPage(currentPage() >= lastPage ? 0 : currentPage() + 1);
+    });
+    prevBtn.addEventListener('click', () => {
+      const lastPage = Math.max(0, slides.length - visibleCount());
+      scrollToPage(currentPage() <= 0 ? lastPage : currentPage() - 1);
+    });
 
     let raf = null;
     track.addEventListener('scroll', () => {
@@ -278,6 +346,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const slides = Array.from(track.children);
     let dots = [];
+    enableMouseDrag(track);
 
     const visibleCount = () => {
       const slideW = slides[0].getBoundingClientRect().width;
@@ -324,8 +393,14 @@ document.addEventListener('DOMContentLoaded', () => {
       track.scrollTo({ left: target * slideW, behavior: 'smooth' });
     };
 
-    nextBtn.addEventListener('click', () => scrollToPage(currentPage() + 1));
-    prevBtn.addEventListener('click', () => scrollToPage(currentPage() - 1));
+    nextBtn.addEventListener('click', () => {
+      const lastPage = Math.max(0, slides.length - visibleCount());
+      scrollToPage(currentPage() >= lastPage ? 0 : currentPage() + 1);
+    });
+    prevBtn.addEventListener('click', () => {
+      const lastPage = Math.max(0, slides.length - visibleCount());
+      scrollToPage(currentPage() <= 0 ? lastPage : currentPage() - 1);
+    });
 
     let raf = null;
     track.addEventListener('scroll', () => {
@@ -402,8 +477,8 @@ document.addEventListener('DOMContentLoaded', () => {
       render();
     }
 
-    nextBtn.addEventListener('click', () => goTo(current + 1));
-    prevBtn.addEventListener('click', () => goTo(current - 1));
+    nextBtn.addEventListener('click', () => goTo(current >= maxIndex() ? 0 : current + 1));
+    prevBtn.addEventListener('click', () => goTo(current <= 0 ? maxIndex() : current - 1));
 
     let raf = null;
     window.addEventListener('resize', () => {
